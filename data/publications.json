@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "Google Scholar (via SerpAPI)",
   "profile": {
     "citations": 152,
@@ -22,6 +22,14 @@
       "year": 2026,
       "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9YTCcVAAAAAJ&pagesize=100&citation_for_view=9YTCcVAAAAAJ:_kc_bZDykSQC"
+    },
+    {
+      "title": "Optimal and robust control techniques for stability enhancement in a renewable integrated power system",
+      "authors": "S Dev, M Hassan, NK Roy, R Islam",
+      "venue": "IFAC Journal of Systems and Control 35, 100354",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9YTCcVAAAAAJ&pagesize=100&citation_for_view=9YTCcVAAAAAJ:KlAtU1dfN6UC"
     },
     {
       "title": "Mission-aware Model Predictive Control for tactical microgrids under monsoon uncertainty",
@@ -70,14 +78,6 @@
       "year": 2025,
       "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9YTCcVAAAAAJ&pagesize=100&citation_for_view=9YTCcVAAAAAJ:8k81kl-MbHgC"
-    },
-    {
-      "title": "Optimal and robust control techniques for stability enhancement in a renewable integrated power system",
-      "authors": "S Dev, M Hassan, NK Roy, R Islam",
-      "venue": "IFAC Journal of Systems and Control, 100354",
-      "year": 2025,
-      "citations": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9YTCcVAAAAAJ&pagesize=100&citation_for_view=9YTCcVAAAAAJ:KlAtU1dfN6UC"
     },
     {
       "title": "Optimal Operation Of Hybrid Power System Using PV And CHP With Resilience Benefits",
